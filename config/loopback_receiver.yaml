@@ -1,0 +1,31 @@
+# Back-to-back loopback test configuration - Receiver
+# For localhost testing without EJFAT hardware
+---
+
+gateway:
+  name: "loopback_receiver"
+  log_level: "INFO"
+
+e2sar:
+  # Localhost URI for back-to-back testing (no port in data address)
+  uri: "ejfat://test@127.0.0.1:9999/lb/1?sync=127.0.0.1:12345&data=127.0.0.1"
+
+  reassembler:
+    data_ip: "127.0.0.1"
+    starting_port: 10000
+    num_recv_threads: 1
+    use_cp: false                 # No control plane for loopback
+    with_lb_header: true          # CRITICAL: true for back-to-back testing
+    event_timeout_ms: 500
+    rcv_socket_buf_size: 1048576  # 1 MB
+
+iceoryx:
+  runtime_name: "loopback_receiver"
+
+  publication:
+    service: "Test"
+    instance: "Sink"
+    event: "Data"
+
+mode:
+  type: "e2sar_to_iox"

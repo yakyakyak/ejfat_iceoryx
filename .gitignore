@@ -1,0 +1,79 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+*.build/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Conan
+conanfile.txt.user
+conan.lock
+graph_info.json
+conanbuildinfo.*
+conaninfo.txt
+*.pyc
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Test outputs
+test_output/
+/tmp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.cache/
+
+# Logs
+*.log
+
+# Claude Code project settings (keep these local)
+.claude/settings.local.json
+.claude/projects/
+.claude/*.jsonl
+
+# Temporary test directories
+/tmp/e2e_test/
+/tmp/e2e_multipath_test/

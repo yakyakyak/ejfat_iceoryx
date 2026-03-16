@@ -1,0 +1,11 @@
+[requires]
+iceoryx/2.0.6
+
+[generators]
+CMakeDeps
+CMakeToolchain
+
+[options]
+
+[layout]
+cmake_layout

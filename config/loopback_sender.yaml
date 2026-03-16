@@ -1,0 +1,32 @@
+# Back-to-back loopback test configuration - Sender
+# For localhost testing without EJFAT hardware
+---
+
+gateway:
+  name: "loopback_sender"
+  log_level: "INFO"
+
+e2sar:
+  # Localhost URI for back-to-back testing
+  uri: "ejfat://test@127.0.0.1:9999/lb/1?sync=127.0.0.1:12345&data=127.0.0.1:10000"
+
+  segmenter:
+    data_id: 1
+    event_src_id: 100
+    use_cp: false          # No control plane for loopback
+    mtu: 1500
+    sync_period_ms: 1000
+    num_send_sockets: 1
+    snd_socket_buf_size: 1048576  # 1 MB
+    rate_gbps: -1.0        # Unlimited
+
+iceoryx:
+  runtime_name: "loopback_sender"
+
+  subscriptions:
+    - service: "Test"
+      instance: "Source"
+      event: "Data"
+
+mode:
+  type: "iox_to_e2sar"

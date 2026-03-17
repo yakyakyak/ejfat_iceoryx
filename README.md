@@ -325,12 +325,26 @@ Each test validates:
 
 ## License
 
-[Your License Here]
+This project is licensed under the BSD 3-Clause License with additional provisions from Lawrence Berkeley National Laboratory. See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2025, The Regents of the University of California, through Lawrence Berkeley National Laboratory.
+
+## Acknowledgments
+
+This project integrates:
+- [Eclipse iceoryx](https://iceoryx.io/) - Zero-copy shared memory IPC framework
+- [EJFAT E2SAR](https://github.com/JeffersonLab/E2SAR) - High-speed network transport library
+- Developed in collaboration with ESnet and Thomas Jefferson National Accelerator Facility
 
 ## Contributing
 
-[Contributing guidelines if applicable]
+Contributions are welcome! Please ensure:
+- Code follows C++17 standards
+- All tests pass (`test_e2e_integrity`, `test_e2e_multipath_integrity`)
+- New features include appropriate tests and documentation
 
 ## Support
 
-For issues, questions, or feature requests, please see the documentation or contact the development team.
+For issues, questions, or feature requests:
+- Open an issue on [GitHub](https://github.com/yakyakyak/ejfat_iceoryx/issues)
+- See documentation in [test/integration/e2e/](test/integration/e2e/)
